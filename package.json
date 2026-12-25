@@ -41,6 +41,7 @@
     "@floating-ui/dom": "^1.8.0",
     "@myriaddreamin/rehype-typst": "^0.7.0",
     "@napi-rs/simple-git": "1.2.0",
+    "@owlbear-rodeo/sdk": "^3.1.0",
     "ansi-truncate": "^1.4.0",
     "async-mutex": "^0.5.0",
     "chokidar": "^5.0.0",
@@ -52,7 +53,7 @@
     "lightningcss": "^1.33.0",
     "micromorph": "^0.4.5",
     "minimatch": "^10.2.6",
-    "preact": "^11.0.0",
+    "preact": "^10.29.8",
     "preact-render-to-string": "^6.6.5",
     "pretty-bytes": "^7.2.0",
     "pretty-time": "^1.1.0",
@@ -72,8 +73,8 @@
     "yargs": "^18.2.0"
   },
   "devDependencies": {
-    "@quartz-community/types": "github:quartz-community/types",
-    "@quartz-community/utils": "github:quartz-community/utils",
+    "@quartz-community/types": "1.0.0",
+    "@quartz-community/utils": "1.0.1",
     "@types/hast": "^3.0.5",
     "@types/node": "^26.6.3",
     "@types/pretty-time": "^1.1.5",
@@ -81,8 +82,8 @@
     "@types/ws": "^8.18.2",
     "@types/yargs": "^17.0.35",
     "esbuild": "^0.28.2",
-    "prettier": "^3.9.9",
+    "prettier": "^3.8.1",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^5.9.3"
   }
 }
